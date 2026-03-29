@@ -1,6 +1,19 @@
 @SimpleLibraryAPI_HostAddress = http://localhost:5156
 
-GET {{SimpleLibraryAPI_HostAddress}}/weatherforecast/
+### ყველა წიგნის მიღება (GET)
+GET {{SimpleLibraryAPI_HostAddress}}/api/books
 Accept: application/json
 
 ###
+### ახალი წიგნის დამატება (POST)
+POST {{SimpleLibraryAPI_HostAddress}}/api/books
+Content-Type: application/json
+
+{
+  "id": 3,
+  "title": "The Witcher",
+  "author": "Andrzej Sapkowski"
+}
+###
+### წიგნის წაშლა (DELETE)
+DELETE {{SimpleLibraryAPI_HostAddress}}/api/books/1
